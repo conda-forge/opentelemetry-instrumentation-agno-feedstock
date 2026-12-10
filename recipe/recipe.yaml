@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-agno
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_agno-${{ version }}.tar.gz
-  sha256: fabc22114358673bb2bc6fa70788df3553d087ea47f42d414a5574be887e3626
+  sha256: 4f3f90ca098951ab5304cf82eb73023883d3107ed1782f57d69308e2e3c09c38
 
 build:
   number: 0
